@@ -1311,3 +1311,28 @@ footer p {
         height: 160px;
     }
 }
+
+/* Mejoras para el formulario de contacto */
+
+.formulario {
+    animation: aparecer .6s ease both;
+}
+
+.formulario .campo input:hover,
+.formulario .campo textarea:hover {
+    border-color: #b7f0d9;
+}
+
+.formulario button {
+    min-width: 170px;
+}
+
+.formulario button:active {
+    transform: scale(.97);
+}
+
+@media (max-width: 600px) {
+    .formulario button {
+        width: 100%;
+    }
+}
