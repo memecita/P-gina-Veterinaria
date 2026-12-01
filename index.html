@@ -3,178 +3,108 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Veterinaria</title>
+    <title>Veterinaria | Inicio</title>
     <link rel="stylesheet" href="style.css">
 </head>
-
 <body>
-
 <header class="Menu-fondo">
     <nav class="Nav-contenedor">
         <div class="Menu-logo">
-            <span>
-                <h1>Veterinaria</h1>
-            </span>
+            <a class="Logo-texto" href="index.html">Veterinaria</a>
         </div>
-
+        <input class="menu-toggle" type="checkbox" id="menu-toggle">
+        <label class="menu-icono" for="menu-toggle" aria-label="Abrir o cerrar el menú">
+            <span></span>
+            <span></span>
+            <span></span>
+        </label>
         <ul class="Menu-links">
-            <li class="Menu-item"><a href="index.html">Home</a></li>
-            <li class="Menu-item"><a href="micuenta.html">Mi Cuenta</a></li>
+            <li class="Menu-item"><a href="index.html">Inicio</a></li>
+            <li class="Menu-item"><a href="micuenta.html">Mi cuenta</a></li>
             <li class="Menu-item"><a href="horarios.html">Horarios</a></li>
-            <li class="Menu-item"><a href="#pagos">Metodos de pago</a></li>
-            <li class="Menu-item"><a href="#deayuda">Centro de ayuda</a></li>
+            <li class="Menu-item"><a href="catalogo.html">Catálogo</a></li>
             <li class="Menu-item"><a href="contacto.html">Contacto</a></li>
         </ul>
-        <br>
     </nav>
 </header>
-
-<section class="fondo-banner">
-    <div class="contenido-banner">
-        <div class="Ubicacion">
-            <p>En Berazategui, Buenos Aires</p>
+<main>
+    <section class="fondo-banner">
+        <div class="contenido-banner">
+            <h1>El cuidado que tus mascotas merecen</h1>
+            <p>Estamos para acompañarte en cada etapa de la vida de tus animales.</p>
+            <div class="ubicacion"><p>Berazategui, Buenos Aires</p></div>
+            <a class="boton" href="horarios.html">Ver horarios</a>
         </div>
-
-        <a class="boton" href="horarios.html">Horarios</a>
-    </div>
-</section>
-
-<div class="subtitulo" id="servicios">
-    <h2>Nuestros servicios</h2>
-</div>
-
-<div class="display-servicios">
-
-    <section class="mis-servicios">
-        <h3>Cuidado</h3>
-        <div class="iconos">
-            <img src="perritoagua.jfif" alt="" width="120%">
-        </div>
-        <p>Cuidamos la higiene y salud de cada animal que cruza nuestras puertas.</p>
     </section>
 
-    <section class="mis-servicios">
-        <h3>Especies</h3>
-        <div class="iconos">
-            <img src="animalespecie.jfif" alt="" width="120%">
-        </div>
-        <p>No atendemos animales exóticos, pero depende de la situación.</p>
-        <br>
-        <br>
+    <section class="subtitulo">
+        <h2>Nuestros servicios</h2>
+        <p>Todo lo que necesitás para cuidar a tus compañeros.</p>
     </section>
 
-    <section class="mis-servicios">
-        <h3>Accesibilidad</h3>
-        <div class="iconos">
-            <img src="animalacce.jpg" alt="" width="120%">
+    <section class="fondo-servicios">
+        <div class="display-servicios">
+            <article class="mis-servicios">
+                <h3>Cuidado</h3>
+                <div class="iconos"><img src="perritoagua.jfif" alt="Perro recibiendo cuidados"></div>
+                <p>Brindamos atención y cuidados para ayudar a mantener la salud y el bienestar de tus mascotas.</p>
+            </article>
+            <article class="mis-servicios">
+                <h3>Especies</h3>
+                <div class="iconos"><img src="animalespecie.jfif" alt="Distintas especies de animales"></div>
+                <p>Atendemos distintas especies, teniendo en cuenta las necesidades de cada animal.</p>
+            </article>
+            <article class="mis-servicios">
+                <h3>Accesibilidad</h3>
+                <div class="iconos"><img src="animalacce.jpg" alt="Mascota en consulta"></div>
+                <p>Buscamos ofrecer un espacio cómodo y accesible para las mascotas y sus familias.</p>
+            </article>
+            <article class="mis-servicios">
+                <h3>Adopción</h3>
+                <div class="iconos"><img src="adopcion.jfif" alt="Animal en adopción"></div>
+                <p>Promovemos la adopción responsable y el compromiso de brindar un hogar seguro.</p>
+            </article>
+            <article class="mis-servicios">
+                <h3>Responsabilidad</h3>
+                <div class="iconos"><img src="animalacce.jpg" alt="Atención responsable de una mascota"></div>
+                <p>La tenencia responsable y los controles periódicos son importantes para su bienestar.</p>
+            </article>
+            <article class="mis-servicios">
+                <h3>Alimento</h3>
+                <div class="iconos"><img src="comida.jfif" alt="Alimento para mascotas"></div>
+                <p>Contamos con productos para acompañar la alimentación y el cuidado diario.</p>
+            </article>
         </div>
-        <p>Nuestro precio es adaptable al propietario de la mascota y su ubicación.</p>
     </section>
 
-    <section class="mis-servicios">
-        <h3>Adopción</h3>
-        <div class="iconos">
-            <img src="adopcion.jfif" alt="" width="120%">
-        </div>
-        <p>Nos encargamos de encontrar una familia o estadía para cada animalito.</p>
+    <section class="fondo-pago">
+        <table class="table2">
+            <tr>
+                <td>
+                    <h2>Productos y pagos</h2>
+                    <p>Visitá nuestro catálogo para conocer algunos de los productos disponibles para tus mascotas.</p>
+                    <a class="boton" href="catalogo.html">Ver catálogo</a>
+                </td>
+                <td>
+                    <h2>¿Necesitás ayuda?</h2>
+                    <p>Si tenés dudas o querés realizar una consulta, podés comunicarte con nosotros desde la página de contacto.</p>
+                    <a class="boton" href="contacto.html">Contactanos</a>
+                </td>
+            </tr>
+        </table>
     </section>
-
-    <section class="mis-servicios">
-        <h3>Responsabilidad</h3>
-        <div class="iconos">
-            <img src="comida.jfif" alt="" width="120%">
-        </div>
-        <p>Dedicamos nuestro tiempo en elegir a los cuidadores y problemas del animal.</p>
-    </section>
-
-    <section class="mis-servicios">
-        <h3>Alimento</h3>
-        <div class="iconos">
-            <img src="animalacce.jpg" alt="" width="120%">
-        </div>
-        <p>Buscamos ayudar a las familias dando alimento específico.</p>
-    </section>
-
-    <br>
-    <br>
-    <br>
-    <br>
-
-</div>
-
-<section class="fondo-pago">
-    <div>
-
-        <br>
-        <br>
-
-        <center>
-            <table class="table2">
-                <tr>
-
-                    <td>
-                        <h2 id="pagos">Métodos de Pago</h2>
-                        <br>
-                        <p>La clínica es muy gratuita, pero los medicamentos especiales son limitados.</p>
-                        <p>Se pueden comprar en nuestro local o por acá:</p>
-                        <br>
-                        <a class="boton" href="catalogo.html">Catálogo</a>
-                        <br>
-                        <br>
-                    </td>
-
-                    <td>
-                        <h2 id="deayuda">Centro de Ayuda</h2>
-                        <br>
-                        <p>Maltrato Animal:</p>
-                        <p>Se recomienda acudir a clínicas con atención 24 horas o al centro veterinario municipal más cercano.</p>
-                        <br>
-                        <a class="boton" href="contacto.html">Contacto</a>
-                        <br>
-                        <br>
-                    </td>
-
-                </tr>
-            </table>
-        </center>
-
-        <br>
-        <br>
-
-    </div>
-</section>
-
-<br>
-<br>
-<br>
-<br>
-
+</main>
 <footer>
-    <nav class="nav-footer">
-
-        <br>
-        <br>
-
-        <h2 style="text-align: center; font-size: 25px;" class="nav__logo">Veterinaria</h2>
-
-        <br>
-        <br>
-
+    <div class="nav-footer">
+        <a class="nav__logo" href="index.html">Veterinaria</a>
         <ul class="nav__list">
-            <li><a href="index.html" class="nav__link">Inicio</a></li>
-            <li><a href="#servicios" class="nav__link">Acerca de</a></li>
-            <li><a href="contacto.html" class="nav__link">Contacto</a></li>
+            <li><a class="nav__link" href="index.html">Inicio</a></li>
+            <li><a class="nav__link" href="horarios.html">Horarios</a></li>
+            <li><a class="nav__link" href="catalogo.html">Catálogo</a></li>
+            <li><a class="nav__link" href="contacto.html">Contacto</a></li>
         </ul>
-
-        <br>
-
-        <p class="nav__link">@ Todos los derechos reservados.</p>
-
-        <br>
-        <br>
-
-    </nav>
+        <p>Atención y cuidado para tus mascotas</p>
+    </div>
 </footer>
-
 </body>
 </html>
