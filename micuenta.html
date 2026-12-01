@@ -3,112 +3,70 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Mi Cuenta</title>
+    <title>Veterinaria | Mi cuenta</title>
     <link rel="stylesheet" href="style.css">
 </head>
-
 <body>
-
 <header class="Menu-fondo">
     <nav class="Nav-contenedor">
-
-        <div class="cuenta-fondo">
-
-            <div class="Menu-logo">
-                <span>
-                    <h1>Mi Cuenta</h1>
-                </span>
-            </div>
-
-            <ul class="Menu-links">
-                <li class="Menu-item"><a href="index.html">Home</a></li>
-                <li class="Menu-item"><a href="micuenta.html">Mi Cuenta</a></li>
-                <li class="Menu-item"><a href="horarios.html">Horarios</a></li>
-                <li class="Menu-item"><a href="index.html#pagos">Metodos de pago</a></li>
-                <li class="Menu-item"><a href="index.html#deayuda">Centro de ayuda</a></li>
-                <li class="Menu-item"><a href="contacto.html">Contacto</a></li>
-            </ul>
-
-            <br>
-
+        <div class="Menu-logo">
+            <a class="Logo-texto" href="index.html">Veterinaria</a>
         </div>
-
+        <input class="menu-toggle" type="checkbox" id="menu-toggle">
+        <label class="menu-icono" for="menu-toggle" aria-label="Abrir o cerrar el menú">
+            <span></span>
+            <span></span>
+            <span></span>
+        </label>
+        <ul class="Menu-links">
+            <li class="Menu-item"><a href="index.html">Inicio</a></li>
+            <li class="Menu-item"><a href="micuenta.html">Mi cuenta</a></li>
+            <li class="Menu-item"><a href="horarios.html">Horarios</a></li>
+            <li class="Menu-item"><a href="catalogo.html">Catálogo</a></li>
+            <li class="Menu-item"><a href="contacto.html">Contacto</a></li>
+        </ul>
     </nav>
 </header>
-
-<section>
-
-    <form class="formulario">
-
+<main class="cuenta-fondo">
+    <form class="formulario" action="#" method="post">
         <fieldset>
-
-            <legend class="subtitulocuenta">Inicia sesión o Registrate gratis</legend>
-
+            <legend>Mi cuenta</legend>
+            <h2 class="subtitulocuenta">Ingresá o creá tu cuenta</h2>
             <div class="contenedor-campos">
-
-                <br>
-                <br>
-
                 <div class="campo">
-                    <label>Nombre de la cuenta:</label>
-                    <input class="input-text" type="text" placeholder="Tu Nombre">
+                    <label for="nombre">Nombre</label>
+                    <input class="input-text" type="text" id="nombre" name="nombre" placeholder="Tu nombre" required>
                 </div>
-
                 <div class="campo">
-                    <label>Correo</label>
-                    <input class="input-text" type="email" placeholder="Tu correo">
+                    <label for="correo">Correo electrónico</label>
+                    <input class="input-text" type="email" id="correo" name="correo" placeholder="nombre@ejemplo.com" required>
                 </div>
-
                 <div class="campo">
-                    <label>Contraseña</label>
-                    <input class="input-text" type="password" placeholder="Tu Contraseña">
+                    <label for="contrasena">Contraseña</label>
+                    <input class="input-text" type="password" id="contrasena" name="contrasena" placeholder="Ingresá tu contraseña" required>
                 </div>
-
-                <div class="campo">
-                    <label class="contraseñaa">¿Deseas guardar está contraseña?</label>
-                    <input class="input-text" type="checkbox">
-                </div>
-
             </div>
-
-            <div class="alinear-derecha flex">
-                <input class="boton w-sm-100" type="submit" value="Guardar">
+            <div class="contraseñaa">
+                <input type="checkbox" id="guardar" name="guardar">
+                <label for="guardar">Recordar mis datos en este dispositivo</label>
             </div>
-
+            <div class="flex alinear-derecha">
+                <button class="botoncuenta" type="submit">Ingresar</button>
+            </div>
         </fieldset>
-
     </form>
-
-</section>
-
-<br>
-
+</main>
 <footer>
-    <nav class="nav-footer">
-
-        <br>
-        <br>
-
-        <h2 style="text-align: center; font-size: 25px;" class="nav__logo">Veterinaria</h2>
-
-        <br>
-        <br>
-
+    <div class="nav-footer">
+        <a class="nav__logo" href="index.html">Veterinaria</a>
         <ul class="nav__list">
-            <li><a href="index.html" class="nav__link">Inicio</a></li>
-            <li><a href="index.html#servicios" class="nav__link">Acerca de</a></li>
-            <li><a href="contacto.html" class="nav__link">Contacto</a></li>
+            <li><a class="nav__link" href="index.html">Inicio</a></li>
+            <li><a class="nav__link" href="horarios.html">Horarios</a></li>
+            <li><a class="nav__link" href="catalogo.html">Catálogo</a></li>
+            <li><a class="nav__link" href="contacto.html">Contacto</a></li>
         </ul>
-
-        <br>
-
-        <p class="nav__link">@ Todos los derechos reservados.</p>
-
-        <br>
-        <br>
-
-    </nav>
+        <p>Atención y cuidado para tus mascotas</p>
+    </div>
 </footer>
-
 </body>
 </html>
