@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Veterinaria | Finalizar compra</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="Menu-fondo">
+    <nav class="Nav-contenedor">
+        <div class="Menu-logo"><a class="Logo-texto" href="index.html">Veterinaria</a></div>
+        <input class="menu-toggle" type="checkbox" id="menu-toggle">
+        <label class="menu-icono" for="menu-toggle" aria-label="Abrir o cerrar el menú">
+            <span></span>
+            <span></span>
+            <span></span>
+        </label>
+        <ul class="Menu-links">
+            <li class="Menu-item"><a href="index.html">Inicio</a></li>
+            <li class="Menu-item"><a href="catalogo.html">Catálogo</a></li>
+            <li class="Menu-item"><a href="contacto.html">Contacto</a></li>
+        </ul>
+    </nav>
+</header>
+
+<main class="catalogo-fondo">
+    <section class="subtitulo">
+        <h2>Finalizar compra</h2>
+        <p>Revisá tus productos y elegí cómo querés pagar.</p>
+    </section>
+
+    <div class="checkout-contenedor">
+        <section class="checkout-panel">
+            <h2>Tu carrito</h2>
+            <div id="lista-carrito"></div>
+            <a class="boton" href="catalogo.html">Seguir comprando</a>
+        </section>
+
+        <section class="checkout-panel">
+            <h2>Resumen del pedido</h2>
+            <div class="total-linea"><span>Subtotal</span><strong id="subtotal">$0</strong></div>
+            <div class="total-linea"><span>Envío</span><strong>A coordinar</strong></div>
+            <div class="total-linea total-final"><span>Total</span><strong id="total">$0</strong></div>
+
+            <h2 style="margin-top:25px;">Medio de pago</h2>
+            <div class="metodo-pago">
+                <label class="metodo-opcion">
+                    <input type="radio" name="pago" value="transferencia" checked>
+                    <span><strong>Transferencia bancaria</strong><br><small>Se muestran los datos para transferir.</small></span>
+                </label>
+                <label class="metodo-opcion">
+                    <input type="radio" name="pago" value="tarjeta">
+                    <span><strong>Tarjeta de crédito o débito</strong><br><small>Requiere una plataforma de pago segura.</small></span>
+                </label>
+            </div>
+
+            <div id="detalle-pago" class="info-pago"></div>
+
+            <form id="form-compra">
+                <div class="campo">
+                    <label for="cliente">Nombre y apellido</label>
+                    <input class="input-text" id="cliente" name="cliente" type="text" placeholder="Tu nombre" required>
+                </div>
+                <div class="campo">
+                    <label for="email-compra">Correo electrónico</label>
+                    <input class="input-text" id="email-compra" name="email" type="email" placeholder="nombre@ejemplo.com" required>
+                </div>
+                <button class="boton" type="submit">Confirmar pedido</button>
+                <p class="checkout-aviso">Esta es una demostración de tienda: no se realiza ningún cobro ni se solicitan datos de tarjetas.</p>
+            </form>
+        </section>
+    </div>
+</main>
+
+<footer>
+    <div class="nav-footer">
+        <a class="nav__logo" href="index.html">Veterinaria</a>
+        <p>Atención y cuidado para tus mascotas</p>
+    </div>
+</footer>
+<script src="compra.js"></script>
+</body>
+</html>
